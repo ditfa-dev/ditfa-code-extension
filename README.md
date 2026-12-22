@@ -2,15 +2,15 @@
   <img src="apps/vscode/media/icon.png" width="96" alt="Ditfa">
 </p>
 
-<h1 align="center">Ditfa Code</h1>
+<h1 align="center">Ditfa Code Extension</h1>
 
 <p align="center">
   The Ditfa coding agent for VS Code, Cursor, Windsurf, VSCodium, and every editor built on VS Code.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ditfa-dev/ditfa-ide/actions/workflows/ci.yml"><img src="https://github.com/ditfa-dev/ditfa-ide/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/ditfa-dev/ditfa-ide/releases/latest"><img src="https://img.shields.io/github/v/release/ditfa-dev/ditfa-ide?label=release" alt="Release"></a>
+  <a href="https://github.com/ditfa-dev/ditfa-code-extension/actions/workflows/ci.yml"><img src="https://github.com/ditfa-dev/ditfa-code-extension/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/ditfa-dev/ditfa-code-extension/releases/latest"><img src="https://img.shields.io/github/v/release/ditfa-dev/ditfa-code-extension?label=release" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License"></a>
 </p>
 
@@ -30,7 +30,7 @@ User documentation lives in the [extension README](apps/vscode/README.md); what 
 ## Install
 
 - **VS Code Marketplace / Open VSX**: search for *Ditfa Code*.
-- **From a release**: download `ditfa-code-<version>.vsix` from [Releases](https://github.com/ditfa-dev/ditfa-ide/releases), check it against the `.sha256` next to it, and run
+- **From a release**: download `ditfa-code-<version>.vsix` from [Releases](https://github.com/ditfa-dev/ditfa-code-extension/releases), check it against the `.sha256` next to it, and run
 
   ```bash
   code --install-extension ditfa-code-0.5.0.vsix
@@ -43,14 +43,14 @@ User documentation lives in the [extension README](apps/vscode/README.md); what 
 | Path | Package | What it is |
 | --- | --- | --- |
 | `apps/vscode` | `ditfa-code` | The extension: host, commands, panels |
-| `packages/protocol` | `@ditfa-ide/protocol` | Engine wire types, generated from the Ditfa CLI |
+| `packages/protocol` | `@ditfa-ide/protocol` | Engine wire types, generated from the Ditfa Code CLI |
 | `packages/contract` | `@ditfa-ide/contract` | Messages between the extension host and its panels |
 | `packages/core` | `@ditfa-ide/core` | Diffs, checkpoints, completion, sessions, voice detection |
 | `packages/cloud` | `@ditfa-ide/cloud` | Ditfa account, models, voice, streaming chat |
 | `packages/roundtable` | `@ditfa-ide/roundtable` | The round-table engine |
 | `packages/webview` | `@ditfa-ide/webview` | Chat panel and settings panel UI |
 
-The design is in [ARCHITECTURE.md](ARCHITECTURE.md). The agent itself, its sandbox, and provider adapters are in [ditfa-dev/ditfa-cli](https://github.com/ditfa-dev/ditfa-cli).
+The design is in [ARCHITECTURE.md](ARCHITECTURE.md). The agent itself, its sandbox, and provider adapters are in [ditfa-dev/ditfa-code-cli](https://github.com/ditfa-dev/ditfa-code-cli).
 
 ## Development
 

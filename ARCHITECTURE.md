@@ -14,7 +14,7 @@
 │          │                                                          │  │     │
 │          │ JSON-RPC over stdio                                      │  │     │
 │          ▼                                                          │  │     │
-│  ditfa app-server  (Rust engine, ditfa-dev/ditfa-cli)               │  │     │
+│  ditfa app-server  (Rust engine, ditfa-dev/ditfa-code-cli)          │  │     │
 │          │ sandbox, tools, MCP                                      │  │     │
 └──────────┼──────────────────────────────────────────────────────────┼──┼─────┘
            ▼                                                          ▼  │

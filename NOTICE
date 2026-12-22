@@ -1,8 +1,8 @@
 Ditfa Code
 Copyright 2026 Ditfa
 
-The wire types in packages/protocol/src/generated are generated from the Ditfa CLI
-(https://github.com/ditfa-dev/ditfa-cli), a derivative work of OpenAI Codex,
+The wire types in packages/protocol/src/generated are generated from the Ditfa Code CLI
+(https://github.com/ditfa-dev/ditfa-code-cli), a derivative work of OpenAI Codex,
 licensed under the Apache License 2.0.
 
 OpenAI Codex

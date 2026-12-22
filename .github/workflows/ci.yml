@@ -55,7 +55,7 @@ jobs:
       - name: Get the latest engine, checked against its published SHA-256
         run: |
           set -euo pipefail
-          base=https://github.com/ditfa-dev/ditfa-cli/releases/latest/download
+          base=https://github.com/ditfa-dev/ditfa-code-cli/releases/latest/download
           archive=ditfa-x86_64-unknown-linux-gnu.tar.gz
           mkdir -p "$RUNNER_TEMP/engine" && cd "$RUNNER_TEMP/engine"
           curl -fsSLO "$base/$archive"

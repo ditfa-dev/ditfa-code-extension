@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ditfa.com/downloads"><img src="https://raw.githubusercontent.com/ditfa-dev/ditfa-ide/main/apps/vscode/media/readme/hero.png" alt="Ditfa Code, the AI coding agent for VS Code that shows its work" width="100%"></a>
+  <a href="https://ditfa.com/downloads"><img src="https://raw.githubusercontent.com/ditfa-dev/ditfa-code-extension/main/apps/vscode/media/readme/hero.png" alt="Ditfa Code, the AI coding agent for VS Code that shows its work" width="100%"></a>
 </p>
 
 <h1 align="center">Ditfa Code: AI coding agent for VS Code</h1>
@@ -19,8 +19,8 @@
   <a href="https://ditfa.com/downloads">Website</a> ·
   <a href="#get-started">Get started</a> ·
   <a href="#faq-and-troubleshooting">FAQ</a> ·
-  <a href="https://github.com/ditfa-dev/ditfa-ide/blob/main/apps/vscode/CHANGELOG.md">What's new in 1.0</a> ·
-  <a href="https://github.com/ditfa-dev/ditfa-ide/issues">Report an issue</a>
+  <a href="https://github.com/ditfa-dev/ditfa-code-extension/blob/main/apps/vscode/CHANGELOG.md">What's new in 1.0</a> ·
+  <a href="https://github.com/ditfa-dev/ditfa-code-extension/issues">Report an issue</a>
 </p>
 
 ---
@@ -29,7 +29,7 @@
 
 Give Ditfa a task and watch it work. A live task list ticks off each step, commands and edits fold into one line you can open, and every turn ends with a card that says what changed, with **Review** and **Undo** one click away.
 
-<p align="center"><img src="https://raw.githubusercontent.com/ditfa-dev/ditfa-ide/main/apps/vscode/media/readme/agent.gif" alt="Ditfa Code agent fixing a TypeScript error: it reads the file, creates a module, runs the tests and reports what changed" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ditfa-dev/ditfa-code-extension/main/apps/vscode/media/readme/agent.gif" alt="Ditfa Code agent fixing a TypeScript error: it reads the file, creates a module, runs the tests and reports what changed" width="100%"></p>
 
 - **You stay in control.** Choose what the agent may touch: read only, ask first, auto inside the workspace, or full access. Read-only is enforced by the engine's sandbox, not by a prompt.
 - **Keep only the parts you want.** Edits show as a diff with a checkbox on every hunk, and each hunk has its own Undo after it lands.
@@ -39,13 +39,13 @@ Give Ditfa a task and watch it work. A live task list ticks off each step, comma
 
 Ask about the code you have open. Select code and choose **Ditfa: Explain Selection**, or attach files with `@` and run commands and skills with `/`. Chat mode answers and explains and never edits files.
 
-<p align="center"><img src="https://raw.githubusercontent.com/ditfa-dev/ditfa-ide/main/apps/vscode/media/readme/chat.gif" alt="Ditfa Code chat explaining selected TypeScript code inside VS Code" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ditfa-dev/ditfa-code-extension/main/apps/vscode/media/readme/chat.gif" alt="Ditfa Code chat explaining selected TypeScript code inside VS Code" width="100%"></p>
 
 ## Fix with Ditfa
 
 The lightbulb on any error or warning offers **Fix with Ditfa**. The fix is written in place, the editor checks it, and the line above offers **Keep**, **Undo** and **Diff**. For a bigger problem, **Fix with Ditfa Agent…** hands it to the agent.
 
-<p align="center"><img src="https://raw.githubusercontent.com/ditfa-dev/ditfa-ide/main/apps/vscode/media/readme/fix.gif" alt="Fix with Ditfa correcting a TypeScript error in place, with Keep, Undo and Diff above the fixed code" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ditfa-dev/ditfa-code-extension/main/apps/vscode/media/readme/fix.gif" alt="Fix with Ditfa correcting a TypeScript error in place, with Keep, Undo and Diff above the fixed code" width="100%"></p>
 
 ## Also in the box
 
@@ -91,7 +91,7 @@ With Ditfa as the provider, Fix with Ditfa runs through your Ditfa account: it u
 The extension is free and open source (Apache-2.0). You pay only for the model you use: a Ditfa plan, your own API key, or nothing at all with a local model.
 
 **Which editors does it work in?**
-VS Code 1.90 or newer and editors built on it, such as Cursor, Windsurf and VSCodium. Install it from your editor's extension marketplace, or from the VSIX on the [GitHub releases](https://github.com/ditfa-dev/ditfa-ide/releases).
+VS Code 1.90 or newer and editors built on it, such as Cursor, Windsurf and VSCodium. Install it from your editor's extension marketplace, or from the VSIX on the [GitHub releases](https://github.com/ditfa-dev/ditfa-code-extension/releases).
 
 **Do I need a Ditfa account?**
 No. An API key or a local model is enough. An account adds your plan's models, Ditfa's tools and voice.
@@ -103,7 +103,7 @@ Only if you allow it. In **Ask first** it asks before every edit and command. In
 Use **Undo** on a hunk, a file or the whole turn, or restore an earlier message as a checkpoint. Effects of commands, such as installed packages, are not undone, and the panel says so.
 
 **The panel says it cannot find or start the engine.**
-Run **Ditfa: Run Diagnostics** for a report you can read and share (it never includes key values), then **Ditfa: Restart Engine**. On a machine with no access to GitHub, copy the binary from a [release](https://github.com/ditfa-dev/ditfa-cli/releases) and use **Ditfa: Locate ditfa Binary…**.
+Run **Ditfa: Run Diagnostics** for a report you can read and share (it never includes key values), then **Ditfa: Restart Engine**. On a machine with no access to GitHub, copy the binary from a [release](https://github.com/ditfa-dev/ditfa-code-cli/releases) and use **Ditfa: Locate ditfa Binary…**.
 
 **Sign-in does not come back to my editor.**
 Some editors cannot receive the sign-in link. Copy the code from the browser page and run **Ditfa: Paste Sign-in Code**.
@@ -118,7 +118,7 @@ It stays quiet until a provider is set. Run **Ditfa: Set Up Tab Autocomplete…*
 With a local model, yes. Extra environment variables for the engine, such as proxy settings, go in `ditfa.env`.
 
 **Where do I report a bug or ask for a feature?**
-Open an issue at [github.com/ditfa-dev/ditfa-ide](https://github.com/ditfa-dev/ditfa-ide/issues). Security reports: see [SECURITY.md](https://github.com/ditfa-dev/ditfa-ide/blob/main/SECURITY.md).
+Open an issue at [github.com/ditfa-dev/ditfa-code-extension](https://github.com/ditfa-dev/ditfa-code-extension/issues). Security reports: see [SECURITY.md](https://github.com/ditfa-dev/ditfa-code-extension/blob/main/SECURITY.md).
 
 ---
 
@@ -263,7 +263,7 @@ VS Code extension host
 
 The extension is a thin client. It spawns `ditfa app-server --listen stdio://`, completes the `initialize` handshake, and drives threads and turns over the same protocol the CLI and TUI use. All agent logic, sandboxing, and provider translation stay in Rust.
 
-The extension is built from the packages in this repository: `@ditfa-ide/protocol` (wire types), `@ditfa-ide/contract` (panel ↔ host messages), `@ditfa-ide/core` (diffs, checkpoints, completion, sessions), `@ditfa-ide/cloud` (Ditfa account, models, voice), `@ditfa-ide/roundtable`, and `@ditfa-ide/webview`. See [ARCHITECTURE.md](https://github.com/ditfa-dev/ditfa-ide/blob/main/ARCHITECTURE.md).
+The extension is built from the packages in this repository: `@ditfa-ide/protocol` (wire types), `@ditfa-ide/contract` (panel ↔ host messages), `@ditfa-ide/core` (diffs, checkpoints, completion, sessions), `@ditfa-ide/cloud` (Ditfa account, models, voice), `@ditfa-ide/roundtable`, and `@ditfa-ide/webview`. See [ARCHITECTURE.md](https://github.com/ditfa-dev/ditfa-code-extension/blob/main/ARCHITECTURE.md).
 
 Protocol types in `packages/protocol/src/generated/` are mirrored from `ditfa-rs/app-server-protocol/schema/typescript`, so the client type-checks against the exact wire contract. Regenerate with:
 
@@ -274,10 +274,10 @@ DITFA_ENGINE_DIR=../ditfa-cli pnpm run sync-protocol
 
 </details>
 
-Building from source and contributing: see the [repository](https://github.com/ditfa-dev/ditfa-ide#readme) and [CONTRIBUTING.md](https://github.com/ditfa-dev/ditfa-ide/blob/main/CONTRIBUTING.md).
+Building from source and contributing: see the [repository](https://github.com/ditfa-dev/ditfa-code-extension#readme) and [CONTRIBUTING.md](https://github.com/ditfa-dev/ditfa-code-extension/blob/main/CONTRIBUTING.md).
 
 ---
 
 ## License
 
-Apache-2.0. See [LICENSE](https://github.com/ditfa-dev/ditfa-ide/blob/main/LICENSE) and [NOTICE](https://github.com/ditfa-dev/ditfa-ide/blob/main/NOTICE). “Ditfa” and the Ditfa mark are trademarks; see [TRADEMARKS.md](https://github.com/ditfa-dev/ditfa-ide/blob/main/TRADEMARKS.md).
+Apache-2.0. See [LICENSE](https://github.com/ditfa-dev/ditfa-code-extension/blob/main/LICENSE) and [NOTICE](https://github.com/ditfa-dev/ditfa-code-extension/blob/main/NOTICE). “Ditfa” and the Ditfa mark are trademarks; see [TRADEMARKS.md](https://github.com/ditfa-dev/ditfa-code-extension/blob/main/TRADEMARKS.md).

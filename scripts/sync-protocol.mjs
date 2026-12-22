@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 const here = dirname(fileURLToPath(import.meta.url));
 const repoRoot = resolve(here, "..");
 const SCHEMA = "ditfa-rs/app-server-protocol/schema/typescript";
-// The engine lives in its own repository (ditfa-dev/ditfa-cli). Point DITFA_ENGINE_DIR at a checkout of it, or keep
+// The engine lives in its own repository (ditfa-dev/ditfa-code-cli). Point DITFA_ENGINE_DIR at a checkout of it, or keep
 // it next to this one.
 const candidates = [process.env.DITFA_ENGINE_DIR, resolve(repoRoot, "../ditfa-cli")].filter(Boolean);
 const engineDir = candidates.find((dir) => existsSync(resolve(dir, SCHEMA)));
