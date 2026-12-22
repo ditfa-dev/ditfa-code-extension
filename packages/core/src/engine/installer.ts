@@ -17,7 +17,7 @@ import type { Logger } from "@ditfa-ide/core/logger";
  * the extension host runs, so a Remote-SSH or WSL window installs on that side.
  */
 
-const REPOSITORY = "ditfa-dev/ditfa-cli";
+const REPOSITORY = "ditfa-dev/ditfa-code-cli";
 const BASE_URL = `https://github.com/${REPOSITORY}/releases/latest/download`;
 const CONNECT_TIMEOUT_MS = 30_000;
 

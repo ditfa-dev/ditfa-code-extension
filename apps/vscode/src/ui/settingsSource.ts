@@ -41,8 +41,8 @@ const FALLBACK_LINKS: SettingsLinks = {
   apiKeys: "https://chat.ditfa.com/api-keys",
   connections: "https://chat.ditfa.com/integrations",
   docs: "https://ditfa.com/docs/ditfa-code",
-  changelog: "https://github.com/ditfa-dev/ditfa-ide/blob/main/apps/vscode/CHANGELOG.md",
-  issues: "https://github.com/ditfa-dev/ditfa-ide/issues",
+  changelog: "https://github.com/ditfa-dev/ditfa-code-extension/blob/main/apps/vscode/CHANGELOG.md",
+  issues: "https://github.com/ditfa-dev/ditfa-code-extension/issues",
 };
 const PERKS: Record<string, string[]> = {
   plus: ["Every Ditfa model in your editor", "Voice: dictation and voice mode", "Ditfa AI tools for the agent"],

@@ -372,8 +372,8 @@ export function sampleSettings(now: number): SettingsSnapshot {
       apiKeys: "https://chat.ditfa.com/api-keys",
       connections: "https://chat.ditfa.com/connections",
       docs: "https://ditfa.com/docs/code",
-      changelog: "https://github.com/ditfa-dev/ditfa-ide/blob/main/apps/vscode/CHANGELOG.md",
-      issues: "https://github.com/ditfa-dev/ditfa-ide/issues",
+      changelog: "https://github.com/ditfa-dev/ditfa-code-extension/blob/main/apps/vscode/CHANGELOG.md",
+      issues: "https://github.com/ditfa-dev/ditfa-code-extension/issues",
     },
     models: [...SUBSCRIPTION_MODELS, ...OWN_MODELS],
     features: {

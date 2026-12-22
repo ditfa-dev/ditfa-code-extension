@@ -2,9 +2,9 @@
 
 ## Reporting a vulnerability
 
-Please do not open a public issue. Use [GitHub's private vulnerability reporting](https://github.com/ditfa-dev/ditfa-ide/security/advisories/new) or email security@ditfa.com with what you found, how to reproduce it, and what it lets an attacker do. We reply within three working days and keep you posted until it is fixed. We credit reporters in the release notes unless you ask us not to.
+Please do not open a public issue. Use [GitHub's private vulnerability reporting](https://github.com/ditfa-dev/ditfa-code-extension/security/advisories/new) or email security@ditfa.com with what you found, how to reproduce it, and what it lets an attacker do. We reply within three working days and keep you posted until it is fixed. We credit reporters in the release notes unless you ask us not to.
 
-Vulnerabilities in the agent, its sandbox, or provider adapters belong to [ditfa-dev/ditfa-cli](https://github.com/ditfa-dev/ditfa-cli/security).
+Vulnerabilities in the agent, its sandbox, or provider adapters belong to [ditfa-dev/ditfa-code-cli](https://github.com/ditfa-dev/ditfa-code-cli/security).
 
 ## Supported versions
 

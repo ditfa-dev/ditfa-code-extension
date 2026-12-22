@@ -11,11 +11,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ditfa-dev/ditfa-ide.git",
+    "url": "git+https://github.com/ditfa-dev/ditfa-code-extension.git",
     "directory": "apps/vscode"
   },
   "bugs": {
-    "url": "https://github.com/ditfa-dev/ditfa-ide/issues"
+    "url": "https://github.com/ditfa-dev/ditfa-code-extension/issues"
   },
   "categories": [
     "AI",

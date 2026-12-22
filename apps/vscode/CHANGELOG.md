@@ -5,6 +5,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Links and the engine download follow the renamed repositories: `ditfa-dev/ditfa-code-extension` and `ditfa-dev/ditfa-code-cli`. Older versions keep working through GitHub redirects.
+
 ## [1.5.0] — 2026-12-08
 
 ### Added
